@@ -1,0 +1,241 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+\usepackage{CormorantGaramond}
+\usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Douglas Jochum} \\ \vspace{1pt}
+    \small Behrbachstrasse 8, 65510 Idstein \\
+    \small +49 176 35772117 $|$ \href{mailto:x@x.com}{\underline{djochum22@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/douglas-jochum}{\underline{LinkedIn}} $|$
+    \href{https://github.com/djochum22}{\underline{GitHub}}
+\end{center}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, TypeScript/JavaScript, SQL (PostgreSQL), HTML/CSS} \\
+     \textbf{Frameworks}{: Vue.js, Spring Boot, Flask} \\
+     \textbf{Developer Tools}{: Git, VS Code} \\
+     %\textbf{DevOps}{: Docker, ArgoCD, Kubernetes, GitHub Actions, Kustomize}
+    }}
+ \end{itemize}
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Instructor - Kids Club(Daycare)}{July 2023 -- Present}
+      {Frankfurt International School (FISW)}{Wiesbaden, DE}
+      \resumeItemListStart
+        \resumeItem{Supervised children in a safe, engaging Kids Club environment by leading age-appropriate activities, encouraging positive social interaction, and maintaining a welcoming atmosphere.}
+        \resumeItem{Communicated professionally with staff and parents while ensuring child safety and following all center policies.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Substitute Teacher - Primary - 8th Grade}{August 2023 -- Present}
+      {Frankfurt International School (FISW)}{Wiesbaden, DE}
+      \resumeItemListStart
+        \resumeItem{Supported students from primary grade level through middle school as a substitute teacher, assisting with daily instruction, classroom management, and student engagement. }
+        \resumeItem{Also covered programming and media classes in middle school, helping maintain lesson continuity and a positive learning environment.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Bus Monitor}{November 2023 -- February 2024}
+      {Frankfurt International School (FISW)}{Wiesbaden, DE}
+      \resumeItemListStart
+        \resumeItem{Monitored students on the bus to ensure a safe, orderly, and respectful ride.}
+        \resumeItem{Assisted with behavior management, boarding and departure, and communicated concerns to staff when needed.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Internship - Information Technology Technician}{August 2023 -- August 2023}
+      {Frankfurt International School (FISW)}{Wiesbaden, DE}
+      \resumeItemListStart
+        \resumeItem{Set up and maintained classroom technology, including smart boards and iPads, and supported the integration of new devices into device management systems.}
+        \resumeItem{Assisted with troubleshooting and ensuring that classroom tech was ready for daily use.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+          {\textbf{Kids Club Check-In System (CS50 Final Project)} $|$ \emph{Flask, SQLite, HTML/CSS/JS}}{}
+          \resumeItemListStart
+            \resumeItem{Built a kids club check-in web application that enables parents to create accounts and register children, and enables instructors to view which children are attending on specific days.}
+          \resumeItemListEnd
+    %   \resumeProjectHeading
+    %       {\textbf{Mini-DCP} $|$ \emph{ArgoCD, Kubernetes, Kustomize, Docker, Spring Boot, Shell scripting, Hetzner}}{June 2025 -- Oct. 2025}
+    %       \resumeItemListStart
+    %         \resumeItem{Built a self-service GitOps-based deployment platform enabling automated, scalable Spring Boot API deployments.}
+    %         \resumeItem{Deployed infrastructure on Hetzner server, developed startup shell scripts to speed up deployment.}
+    %       \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{Client-Server Chat System (Rechnernetze)} $|$ \emph{Java}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented a working client–server chat system to learn how clients and servers communicate and interact over a network.}
+          \resumeItemListEnd
+    \resumeProjectHeading
+          {\textbf{JavaFX Beat Soundboard} $|$ \emph{Java, JavaFX}}{}
+          \resumeItemListStart
+            \resumeItem{Built a JavaFX soundboard application that lets users create beats by triggering and layering sounds.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {RheinMain University of Applied Sciences}{October 2024 - Present}
+      {Media \& Computer Science (B.Sc.)}{Wiesbaden, DE}
+      \resumeItemListStart
+        \resumeItem{GPA: 1.7}
+        % \resumeItem{Thesis (Grade 1.3): An AI-based Web-Platform to simplify German Standard Language Texts}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Frankfurt International School}{August 2008 -- June 2023}
+      {IB-Diploma, Bilingual.}{Oberursel(Taunus), DE}
+  \resumeSubHeadingListEnd
+
+%-----------COURSES---------
+\section{Courses}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+        {\textbf{CS50: Introduction to Computer Science (HarvardX)}}{}
+    \resumeSubHeadingListEnd
+
+%---------GENERAL SKILLS--------
+ \section{General Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Spoken Languages}{: English(Native), German(Native)} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
