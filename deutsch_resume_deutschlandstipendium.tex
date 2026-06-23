@@ -1,0 +1,251 @@
+%-------------------------
+% Lebenslauf in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[ngerman]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------SCHRIFTOPTIONEN----------
+\usepackage{CormorantGaramond}
+\usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Eigene Befehle
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  LEBENSLAUF BEGINNT HIER  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------KOPFZEILE----------
+\begin{center}
+    \textbf{\Huge \scshape Douglas Jochum} \\ \vspace{1pt}
+    \small Behrbachstraße 8, 65510 Idstein \\
+    \small +49 176 35772117 $|$ \href{mailto:djochum22@gmail.com}{\underline{djochum22@gmail.com}} $|$
+    \href{https://linkedin.com/in/douglas-jochum}{\underline{LinkedIn}} $|$
+    \href{https://github.com/djochum22}{\underline{GitHub}}
+\end{center}
+
+%-----------AUSBILDUNG-----------
+\section{Ausbildung}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Hochschule RheinMain}{Oktober 2024 -- heute}
+      {Medieninformatik (B.Sc.)}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Notendurchschnitt: 1{,}7}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Hochschule RheinMain}{April 2024 -- August 2024}
+      {Digital Business Management}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Abschluss eines Semesters vor dem Wechsel in den Studiengang Medieninformatik.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Frankfurt International School}{August 2008 -- Juni 2023}
+      {IB-Diplom, Bilingual (Deutsch/Englisch)}{Oberursel (Taunus)}
+  \resumeSubHeadingListEnd
+
+%-----------BERUFSERFAHRUNG-----------
+\section{Berufserfahrung}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Betreuer -- Kids Club (Hort)}{Juli 2023 -- heute}
+      {Frankfurt International School (FISW)}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Betreuung von Kindern in einem sicheren und förderlichen Hortumfeld durch altersgerechte Aktivitäten, Förderung positiver sozialer Interaktionen und Aufrechterhaltung einer einladenden Atmosphäre.}
+        \resumeItem{Professionelle Kommunikation mit Mitarbeitenden und Erziehungsberechtigten unter Einhaltung aller Sicherheits- und Einrichtungsrichtlinien.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Vertretungslehrer -- Grundschule bis Klasse 8}{August 2023 -- heute}
+      {Frankfurt International School (FISW)}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Unterstützung von Schülerinnen und Schülern der Grundschule bis zur Mittelstufe als Vertretungslehrkraft mit täglicher Unterrichtsassistenz, Klassenführung und Förderung des Lernengagements.}
+        \resumeItem{Übernahme von Programmier- und Medienkursen in der Mittelstufe zur Sicherstellung von Unterrichtskontinuität und einem positiven Lernumfeld.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Nachhilfelehrer Mathematik (Ehrenamtlich)}{April 2024 -- August 2024}
+      {Hochschule RheinMain}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Freiwillige und kostenlose Einzelbetreuung eines Kommilitonen in Mathematik während des Semesters im Studiengang Digital Business Management zur Stärkung des Fachverständnisses.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Busbegleiter}{November 2023 -- Februar 2024}
+      {Frankfurt International School (FISW)}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Begleitung von Schülerinnen und Schülern im Schulbus zur Gewährleistung eines sicheren und geordneten Ablaufs.}
+        \resumeItem{Unterstützung beim Verhaltensmanagement sowie beim Ein- und Aussteigen; Weitergabe relevanter Beobachtungen an das Schulpersonal.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Praktikum -- IT-Techniker}{August 2023}
+      {Frankfurt International School (FISW)}{Wiesbaden}
+      \resumeItemListStart
+        \resumeItem{Einrichtung und Wartung von Unterrichtstechnologie (Smartboards, iPads) sowie Unterstützung bei der Integration neuer Geräte in bestehende Geräteverwaltungssysteme.}
+        \resumeItem{Fehlersuche und -behebung zur Sicherstellung der täglichen Einsatzbereitschaft der Unterrichtstechnik.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EHRENAMT \& GESELLSCHAFTLICHES ENGAGEMENT-----------
+\section{Ehrenamt \& Gesellschaftliches Engagement}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Kassenprüfer}{2026 -- 2027}
+      {Hünstetten STORM Baseball Club}{Hünstetten}
+      \resumeItemListStart
+        \resumeItem{Gewählter Kassenprüfer des Vereins für zwei Jahre -- verantwortlich für die unabhängige Prüfung der Vereinsfinanzen und Sicherstellung ordnungsgemäßer Buchführung.}
+        \resumeItem{Ehrenamtliche Übernahme von Verantwortung auf Vorstandsebene als aktiver Spieler des Vereins.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Jugend-Schiedsrichter Baseball}{Jährliches Engagement}
+      {Hünstetten STORM Baseball Club}{Hünstetten}
+      \resumeItemListStart
+        \resumeItem{Jährlicher Einsatz als ehrenamtlicher Schiedsrichter bei Jugendspielen für Kinder und Jugendliche im Alter von 6 bis 15 Jahren -- zur Förderung von Fair Play, Regelverständnis und einem positiven Sportumfeld.}
+        \resumeItem{Aktiver Beitrag zur Nachwuchsförderung und Gemeinschaft des Vereins neben dem eigenen Wettkampfsport.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SPORT-----------
+\section{Sport}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Baseballspieler -- Deutsche Baseball Liga (DBL)}{2023 -- heute}
+      {Hünstetten STORM}{Hünstetten}
+      \resumeItemListStart
+        \resumeItem{Aktiver Spieler in der Deutschen Baseball Liga (1. Bundesliga) für die Hünstetten STORM -- parallel zum Vollzeitstudium an der Hochschule RheinMain.}
+        \resumeItem{Einsatz auf mehreren Positionen (Catcher, Pitcher, First Base, Outfield); langjähriges Vereinsmitglied und vereinseigener Nachwuchsspieler.}
+        \resumeItem{Verbindung von Spitzensport und akademischer Leistung als Ausdruck von Disziplin, Teamgeist und hoher Selbstorganisation.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJEKTE-----------
+\section{Projekte}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Kids-Club-Anmeldesystem (CS50-Abschlussprojekt)} $|$ \emph{Flask, SQLite, HTML/CSS/JS}}{}
+          \resumeItemListStart
+            \resumeItem{Entwicklung einer webbasierten Anwendung, über die Eltern Konten erstellen und Kinder anmelden können; Betreuende können die Anwesenheit für bestimmte Tage einsehen.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Client-Server-Chatsystem (Rechnernetze)} $|$ \emph{Java}}{}
+          \resumeItemListStart
+            \resumeItem{Implementierung eines funktionsfähigen Client-Server-Chatsystems zur Veranschaulichung netzwerktechnischer Kommunikationsprinzipien.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{JavaFX Beat Soundboard} $|$ \emph{Java, JavaFX}}{}
+          \resumeItemListStart
+            \resumeItem{Entwicklung einer JavaFX-Soundboard-Anwendung, mit der Nutzer Beats durch das Auslösen und Überlagern von Sounds erstellen können.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------KURSE-----------
+\section{Kurse}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{CS50: Introduction to Computer Science (HarvardX)}}{Oktober 2023 -- Dezember 2023}
+    \resumeSubHeadingListEnd
+
+%-----------TECHNISCHE KENNTNISSE-----------
+\section{Technische Kenntnisse}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programmiersprachen}{: Java, Python, TypeScript/JavaScript, SQL (PostgreSQL), HTML/CSS} \\
+     \textbf{Frameworks}{: Vue.js, Spring Boot, Flask} \\
+     \textbf{Entwicklungswerkzeuge}{: Git, VS Code} \\
+    }}
+ \end{itemize}
+
+%-----------ALLGEMEINE KENNTNISSE-----------
+\section{Allgemeine Kenntnisse}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Sprachen}{: Englisch (Muttersprache), Deutsch (Muttersprache)} \\
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
