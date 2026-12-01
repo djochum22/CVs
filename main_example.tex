@@ -1,0 +1,194 @@
+%% Master CV - Douglas Kai Jochum
+%% Layout: single-column "Charter" resume style (from Oct6_26_CV.pdf).
+%% Merged master reference: use as the source when tailoring role-specific CVs.
+%% No profile/summary section: positioning belongs in the cover letter.
+%% Every Work Experience and Projects bullet follows Google's XYZ formula:
+%%   "Accomplished [X], as measured by [Y], by doing [Z]". Metrics must be real.
+%% Compile with: pdflatex main_example.tex  (Charter via the psnfss `charter` package)
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage[margin=0.75in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Douglas Kai Jochum - CV}]{hyperref}
+\usepackage{needspace}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{tabularx}
+
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\urlstyle{same}
+
+% Section headings: small caps with a rule
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\vspace{-2pt}\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{7pt}
+
+% Entry macros
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{%
+  \needspace{5\baselineskip}%
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}}
+\newcommand{\resumeProject}[2]{%
+  \needspace{4\baselineskip}%
+  \item\small\textbf{#1}\ifx\relax#2\relax\else\ $|$ \emph{#2}\fi\vspace{-3pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.3in,label=\textbullet,itemsep=1pt,topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+%----------- HEADER -----------
+\begin{center}
+  {\Huge \scshape \textbf{Douglas Jochum}} \\ \vspace{3pt}
+  \small Behrbachstra\ss{}e 8, 65510 Idstein \\ \vspace{1pt}
+  +49 176 35772117 $|$ \href{mailto:djochum22@gmail.com}{\underline{djochum22@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/douglas-jochum/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/djochum22}{\underline{GitHub}}
+\end{center}
+
+%----------- TECHNICAL SKILLS -----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in,label={},itemsep=0pt]
+  \small{\item
+    \textbf{Programming Languages}: Java (strong), Python, JavaScript/TypeScript, SQL, C \\
+    \textbf{Backend \& Frameworks}: Spring Boot, Spring Security/JWT, REST APIs, JUnit, Gradle, Flask, Vue.js, PostgreSQL \\
+    \textbf{Machine Learning \& Computer Vision}: PyTorch, OpenCV, YOLO, scikit-learn, NumPy, model training, evaluation, data preprocessing \\
+    \textbf{Core Knowledge}: Algorithms \& Data Structures, Computer Networks (TCP/UDP, TLS), Applied Mathematics \\
+    \textbf{Tools}: Git, Linux/Unix, VS Code, Vitest, Playwright, Claude Code
+  }
+\end{itemize}
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Hochschule RheinMain}{October 2024 -- Expected March 2028}
+    {Media Informatics (B.Sc.)}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Grade average: 1.6 (German scale, 1.0 = best); 1.0 in Artificial Intelligence, Computer Networks and Security, Web-based Applications, Development of Interactive Applications and Applied Mathematics}
+      \resumeItem{Further coursework: Software Engineering (1.3), Programming 1 and 2 (1.3), Database Systems (1.7), Algorithms \& Data Structures, Linear Algebra, Computer Graphics}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Hochschule RheinMain}{April 2024 -- August 2024}
+    {Digital Business Management}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Completed one semester before switching to Media Informatics}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Frankfurt International School}{August 2008 -- June 2023}
+    {IB Diploma, Bilingual (German/English)}{Oberursel (Taunus)}
+\resumeSubHeadingListEnd
+
+%----------- WORK EXPERIENCE -----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Working Student -- Computer Vision / Machine Learning}{November 2026 -- Present}
+    {Hochschule RheinMain (Prof. Dr. Ulrich Schwanecke)}{Wiesbaden}
+    \resumeItemListStart
+      % TODO(XYZ): add Y (a result or measure) once the prototype has one
+      \resumeItem{Building a label-classification prototype with Prof. Schwanecke, by running a YOLO model with OpenCV on a Raspberry Pi}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Teaching Assistant -- Programming 3 (C and Python)}{October 2026 -- Present}
+    {Hochschule RheinMain}{Wiesbaden}
+    \resumeItemListStart
+      % TODO(XYZ): add Y (e.g. students supported per week / group size)
+      \resumeItem{Help students in an introductory C and Python course solve their weekly exercises, by explaining concepts and walking them through debugging their own code}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Caregiver -- Kids Club (After-School Care)}{June 2023 -- November 2026}
+    {Frankfurt International School (FISW)}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Kept up to 20 children at a time safe and engaged in a two-hour after-school program for over three years, by running age-appropriate activities and following all safety and facility guidelines}
+      \resumeItem{Kept parents and staff informed about the children in my care, by communicating clearly and professionally with both}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Substitute Teacher -- Primary School to Grade 8}{August 2023 -- November 2026}
+    {Frankfurt International School (FISW)}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Kept classes from primary school to grade 8 learning during teacher absences for over three years, by managing the classroom and keeping students engaged with the lesson}
+      \resumeItem{Maintained continuity in middle-school programming and media classes, by teaching them myself when the regular teacher was out}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Mathematics Tutor (Volunteer)}{April 2024 -- August 2024}
+    {Hochschule RheinMain}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Supported a fellow Digital Business Management student through a full semester of mathematics, by giving free one-on-one tutoring}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Bus Monitor}{November 2023 -- February 2024}
+    {Frankfurt International School (FISW)}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Kept school bus rides safe and orderly for four months, by supervising students, managing boarding and disembarking, and reporting relevant observations to school staff}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Internship -- IT Technician}{August 2023}
+    {Frankfurt International School (FISW)}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Kept classroom smartboards and iPads ready for daily teaching, by setting them up, troubleshooting faults and integrating new devices into the existing device management system}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- PROJECTS -----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProject{Neural Network Training with PyTorch (University Project)}{Python, PyTorch}
+  \resumeItemListStart
+    % TODO(XYZ): add the actual validation accuracy before/after tuning
+    \resumeItem{Trained neural networks for supervised learning tasks end to end, by implementing data preprocessing, model design and performance evaluation in PyTorch}
+    \resumeItem{Improved model accuracy and generalization, as measured by validation metrics, by experimenting with hyperparameters, loss functions and optimizers and iteratively refining the architecture}
+  \resumeItemListEnd
+  \resumeProject{Client-Server Chat System (Computer Networks)}{Java}
+  \resumeItemListStart
+    \resumeItem{Delivered reliable, concurrent chat with acknowledged UDP messages over a TLS-secured TCP control channel, by designing and implementing a multi-threaded client-server system in Java}
+    \resumeItem{Made client and server agree on every message, covering registration, login, who's online, chat requests and error codes, by specifying a custom text protocol in ABNF and implementing a codec with a typed message hierarchy}
+  \resumeItemListEnd
+  \resumeProject{FocusQuest -- Focus App (Personal Project)}{Java 21, Spring Boot, Vue.js, TypeScript}
+  \resumeItemListStart
+    \resumeItem{Built a local-first focus app with 40+ REST endpoints, by combining a Spring Boot REST API (JWT authentication, Flyway, H2), a Vue 3 web app and a Chrome extension that blocks distracting websites during focus sessions}
+    \resumeItem{Backed session workflows, streaks and data export/deletion with 430+ JUnit tests and 630+ Vitest and Playwright tests, by driving each feature through specifications and tests}
+  \resumeItemListEnd
+  \resumeProject{Kids Club Registration System (CS50 Final Project)}{Flask, SQLite, HTML/CSS/JS}
+  \resumeItemListStart
+    \resumeItem{Let parents register their children online and caregivers view attendance for any day, by building a Flask/SQLite web app with user authentication and separate parent and staff roles}
+  \resumeItemListEnd
+  \resumeProject{JavaFX Beat Soundboard}{Java, JavaFX}
+  \resumeItemListStart
+    \resumeItem{Let users create their own beats, by building a JavaFX soundboard that triggers and layers sounds}
+  \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------- COURSES -----------
+\section{Courses}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {CS50: Introduction to Computer Science (HarvardX)}{October 2023 -- December 2023}
+    {Certificate completed 31 December 2023}{Online}
+  \resumeSubheading
+    {Artificial Intelligence (University Course)}{Summer Semester 2026}
+    {Hochschule RheinMain, grade 1.0}{Wiesbaden}
+    \resumeItemListStart
+      \resumeItem{Earned the best grade (1.0), by working through supervised and unsupervised learning, model evaluation and practical implementation with PyTorch}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- LANGUAGES -----------
+\section{Languages}
+\begin{itemize}[leftmargin=0.15in,label={}]
+  \small{\item \textbf{Languages}: English (native), German (native)}
+\end{itemize}
+
+\end{document}
